@@ -40,7 +40,11 @@
                 "name": "fa-solid fa-tower-broadcast",
                 "backgroundColor": "#ff1f4b",
                 "color": "#fff"
-            }
+            },
+            "optional-dependencies": [
+                "flarum/realtime",
+                "ernestdefoe/onair-plus"
+            ]
         },
         "branch-alias": {
             "dev-master": "0.1.x-dev",
