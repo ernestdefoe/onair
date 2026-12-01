@@ -104,4 +104,9 @@ return [
 
     (new Extend\ServiceProvider())
         ->register(OnAirServiceProvider::class),
+
+    // Listeners written for the old Ernestdefoe\OnAir\ spelling (before 0.1.13) still hear each event once.
+    (new \Flarum\Extend\Event())
+        ->listen(\ErnestDefoe\OnAir\Event\StreamStarted::class, \ErnestDefoe\OnAir\OldEventNames::class)
+        ->listen(\ErnestDefoe\OnAir\Event\StreamEnded::class, \ErnestDefoe\OnAir\OldEventNames::class),
 ];
