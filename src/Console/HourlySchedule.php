@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\OnAir\Console;
+namespace ErnestDefoe\OnAir\Console;
 
 use Illuminate\Console\Scheduling\Event;
 

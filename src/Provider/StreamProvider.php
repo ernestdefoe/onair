@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\OnAir\Provider;
+namespace ErnestDefoe\OnAir\Provider;
 
 /**
  * A source a member can go live from. Lite ships YouTube + Twitch.

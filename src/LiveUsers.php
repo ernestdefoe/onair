@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\OnAir;
+namespace ErnestDefoe\OnAir;
 
-use Ernestdefoe\OnAir\Model\Stream;
+use ErnestDefoe\OnAir\Model\Stream;
 use Flarum\Api\Context;
 use WeakMap;
 

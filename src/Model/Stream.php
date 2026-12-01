@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\OnAir\Model;
+namespace ErnestDefoe\OnAir\Model;
 
 use Flarum\Database\AbstractModel;
 use Flarum\Discussion\Discussion;

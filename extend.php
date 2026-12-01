@@ -1,15 +1,15 @@
 <?php
 
-use Ernestdefoe\OnAir\Access\StreamPolicy;
-use Ernestdefoe\OnAir\Api\Controller\ListLiveController;
-use Ernestdefoe\OnAir\Api\Resource\StreamResource;
-use Ernestdefoe\OnAir\Console\HourlySchedule;
-use Ernestdefoe\OnAir\Console\ReapStaleStreamsCommand;
-use Ernestdefoe\OnAir\Event\StreamEnded;
-use Ernestdefoe\OnAir\Event\StreamStarted;
-use Ernestdefoe\OnAir\LiveUsers;
-use Ernestdefoe\OnAir\Model\Stream;
-use Ernestdefoe\OnAir\OnAirServiceProvider;
+use ErnestDefoe\OnAir\Access\StreamPolicy;
+use ErnestDefoe\OnAir\Api\Controller\ListLiveController;
+use ErnestDefoe\OnAir\Api\Resource\StreamResource;
+use ErnestDefoe\OnAir\Console\HourlySchedule;
+use ErnestDefoe\OnAir\Console\ReapStaleStreamsCommand;
+use ErnestDefoe\OnAir\Event\StreamEnded;
+use ErnestDefoe\OnAir\Event\StreamStarted;
+use ErnestDefoe\OnAir\LiveUsers;
+use ErnestDefoe\OnAir\Model\Stream;
+use ErnestDefoe\OnAir\OnAirServiceProvider;
 use Flarum\Api\Context;
 use Flarum\Api\Resource\UserResource;
 use Flarum\Api\Schema;

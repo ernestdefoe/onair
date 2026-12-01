@@ -1,13 +1,13 @@
 <?php
 
-namespace Ernestdefoe\OnAir;
+namespace ErnestDefoe\OnAir;
 
-use Ernestdefoe\OnAir\Event\StreamEnded;
-use Ernestdefoe\OnAir\Event\StreamStarted;
-use Ernestdefoe\OnAir\Model\Stream;
-use Ernestdefoe\OnAir\Provider\ProviderManager;
-use Ernestdefoe\OnAir\Provider\TwitchProvider;
-use Ernestdefoe\OnAir\Provider\YouTubeProvider;
+use ErnestDefoe\OnAir\Event\StreamEnded;
+use ErnestDefoe\OnAir\Event\StreamStarted;
+use ErnestDefoe\OnAir\Model\Stream;
+use ErnestDefoe\OnAir\Provider\ProviderManager;
+use ErnestDefoe\OnAir\Provider\TwitchProvider;
+use ErnestDefoe\OnAir\Provider\YouTubeProvider;
 use Flarum\Foundation\AbstractServiceProvider;
 use Flarum\Locale\TranslatorInterface;
 use Illuminate\Contracts\Container\Container;
@@ -25,6 +25,12 @@ class OnAirServiceProvider extends AbstractServiceProvider
                 $container->make(TranslatorInterface::class)
             );
         });
+
+        // The namespace was Ernestdefoe\OnAir\ (lower-case d) until this release: an extension that still
+        // resolves these by that spelling gets the same shared instance (container keys are case-sensitive).
+        foreach ([ProviderManager::class] as $abstract) {
+            $this->container->alias($abstract, 'Ernestdefoe'.substr($abstract, 11)); // standards-ok: compat spelling
+        }
     }
 
     public function boot(Dispatcher $events): void

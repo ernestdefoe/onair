@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\OnAir\Api\Controller;
+namespace ErnestDefoe\OnAir\Api\Controller;
 
-use Ernestdefoe\OnAir\Model\Stream;
+use ErnestDefoe\OnAir\Model\Stream;
 use Laminas\Diactoros\Response\JsonResponse;
 use Psr\Http\Message\ResponseInterface;
 use Psr\Http\Message\ServerRequestInterface;

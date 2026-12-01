@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\OnAir\Tests\integration\console;
+namespace ErnestDefoe\OnAir\Tests\integration\console;
 
 use Carbon\Carbon;
 use Flarum\Testing\integration\ConsoleTestCase;

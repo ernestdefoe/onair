@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\OnAir\Tests\integration\api;
+namespace ErnestDefoe\OnAir\Tests\integration\api;
 
 use Carbon\Carbon;
-use Ernestdefoe\OnAir\Model\Stream;
+use ErnestDefoe\OnAir\Model\Stream;
 use Flarum\Discussion\Discussion;
 use Flarum\Testing\integration\RetrievesAuthorizedUsers;
 use Flarum\Testing\integration\TestCase;

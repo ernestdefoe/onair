@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\OnAir\Provider;
+namespace ErnestDefoe\OnAir\Provider;
 
 class YouTubeProvider implements StreamProvider
 {

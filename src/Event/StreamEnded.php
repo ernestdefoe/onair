@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\OnAir\Event;
+namespace ErnestDefoe\OnAir\Event;
 
-use Ernestdefoe\OnAir\Model\Stream;
+use ErnestDefoe\OnAir\Model\Stream;
 
 class StreamEnded
 {

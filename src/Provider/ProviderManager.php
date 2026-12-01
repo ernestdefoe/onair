@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\OnAir\Provider;
+namespace ErnestDefoe\OnAir\Provider;
 
 use Flarum\Foundation\ValidationException;
 use Flarum\Locale\TranslatorInterface;

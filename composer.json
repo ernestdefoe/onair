@@ -24,12 +24,13 @@
     },
     "autoload": {
         "psr-4": {
-            "Ernestdefoe\\OnAir\\": "src/"
-        }
+            "ErnestDefoe\\OnAir\\": "src/"
+        },
+        "files": ["compat.php"]
     },
     "autoload-dev": {
         "psr-4": {
-            "Ernestdefoe\\OnAir\\Tests\\": "tests/"
+            "ErnestDefoe\\OnAir\\Tests\\": "tests/"
         }
     },
     "extra": {

@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\OnAir\Console;
+namespace ErnestDefoe\OnAir\Console;
 
 use Carbon\Carbon;
-use Ernestdefoe\OnAir\Model\Stream;
+use ErnestDefoe\OnAir\Model\Stream;
 use Flarum\Settings\SettingsRepositoryInterface;
 use Illuminate\Console\Command;
 

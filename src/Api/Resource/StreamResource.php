@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\OnAir\Api\Resource;
+namespace ErnestDefoe\OnAir\Api\Resource;
 
 use Carbon\Carbon;
-use Ernestdefoe\OnAir\Model\Stream;
-use Ernestdefoe\OnAir\Provider\ProviderManager;
+use ErnestDefoe\OnAir\Model\Stream;
+use ErnestDefoe\OnAir\Provider\ProviderManager;
 use Flarum\Api\Context;
 use Flarum\Api\Endpoint;
 use Flarum\Api\Resource\AbstractDatabaseResource;

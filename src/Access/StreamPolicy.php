@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\OnAir\Access;
+namespace ErnestDefoe\OnAir\Access;
 
-use Ernestdefoe\OnAir\Model\Stream;
+use ErnestDefoe\OnAir\Model\Stream;
 use Flarum\User\Access\AbstractPolicy;
 use Flarum\User\User;
 
