@@ -19,8 +19,7 @@
         "flarum/core": "^2.0"
     },
     "suggest": {
-        "flarum/realtime": "^1.0 — enables instant LIVE-badge push; OnAir transparently falls back to polling without it.",
-        "ernestdefoe/onair-plus": "OnAir+ add-on — built-in RTMP server (self-hosted or managed ingest), HLS playback, multistream, VOD, live chat and notifications."
+        "flarum/realtime": "^1.0 — enables instant LIVE-badge push; OnAir transparently falls back to polling without it."
     },
     "autoload": {
         "psr-4": {
@@ -43,8 +42,7 @@
                 "color": "#fff"
             },
             "optional-dependencies": [
-                "flarum/realtime",
-                "ernestdefoe/onair-plus"
+                "flarum/realtime"
             ]
         },
         "branch-alias": {
