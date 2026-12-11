@@ -1,34 +1,20 @@
 import app from 'flarum/forum/app';
 import extractText from 'flarum/common/utils/extractText';
 import { extend } from 'flarum/common/extend';
-import Model from 'flarum/common/Model';
-import User from 'flarum/common/models/User';
 import IndexSidebar from 'flarum/forum/components/IndexSidebar';
 import SessionDropdown from 'flarum/forum/components/SessionDropdown';
 import Button from 'flarum/common/components/Button';
 import LinkButton from 'flarum/common/components/LinkButton';
 
-import Stream from './common/models/Stream';
 import addLiveBadge from './forum/addLiveBadge';
 import registerProviders from './forum/providers';
 import setupPresence from './forum/presence';
 import LiveNowWidget from './forum/components/LiveNowWidget';
 import LiveStreamsWidget from './forum/components/LiveStreamsWidget';
 import GoLiveModal from './forum/components/GoLiveModal';
-import StreamPage from './forum/components/StreamPage';
-import LiveDirectoryPage from './forum/components/LiveDirectoryPage';
 import extendRealtime from './forum/extendRealtime';
 
 app.initializers.add('ernestdefoe-onair', () => {
-  // Register the Stream model so app.store.createRecord('onair-streams') works.
-  app.store.models['onair-streams'] = Stream;
-
-  // Extend the core User model with the OnAir state.
-  User.prototype.isLive = Model.attribute('isLive');
-  User.prototype.liveStream = function () {
-    return Model.hasOne('liveStream').call(this);
-  };
-
   // Shared runtime namespace.
   app.onair = {
     liveStreams: [],
@@ -50,9 +36,6 @@ app.initializers.add('ernestdefoe-onair', () => {
   if ('flarum-realtime' in flarum.extensions) {
     extendRealtime();
   }
-
-  app.routes['ernestdefoe-onair.index'] = { path: '/onair', component: LiveDirectoryPage };
-  app.routes['ernestdefoe-onair.stream'] = { path: '/onair/:id', component: StreamPage };
 
   // "Go Live" entry in the session (avatar) dropdown — gated by permission.
   extend(SessionDropdown.prototype, 'items', function (items) {

@@ -1,23 +1,19 @@
 import Model from 'flarum/common/Model';
 
-export default class Stream extends Model {}
+export default class Stream extends Model {
+  provider = Model.attribute('provider');
+  status = Model.attribute('status');
+  title = Model.attribute('title');
+  channelUrl = Model.attribute('channelUrl');
+  embedUrl = Model.attribute('embedUrl');
+  externalId = Model.attribute('externalId');
+  viewerCount = Model.attribute('viewerCount');
+  discussionId = Model.attribute('discussionId');
+  startedAt = Model.attribute('startedAt', Model.transformDate);
+  canEdit = Model.attribute('canEdit');
+  user = Model.hasOne('user');
 
-Stream.prototype.provider = Model.attribute('provider');
-Stream.prototype.status = Model.attribute('status');
-Stream.prototype.title = Model.attribute('title');
-Stream.prototype.channelUrl = Model.attribute('channelUrl');
-Stream.prototype.embedUrl = Model.attribute('embedUrl');
-Stream.prototype.externalId = Model.attribute('externalId');
-Stream.prototype.viewerCount = Model.attribute('viewerCount');
-Stream.prototype.discussionId = Model.attribute('discussionId');
-Stream.prototype.startedAt = Model.attribute('startedAt', Model.transformDate);
-Stream.prototype.canEdit = Model.attribute('canEdit');
-
-// Relations must use `.call(this)` (the `(this)` form throws "reading 'data'").
-Stream.prototype.user = function () {
-  return Model.hasOne('user').call(this);
-};
-
-Stream.prototype.isLive = function () {
-  return this.status() === 'live';
-};
+  isLive() {
+    return this.status() === 'live';
+  }
+}
